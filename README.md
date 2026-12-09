@@ -4,6 +4,18 @@ A guide to installing and running **Project Reality** on Linux using Lutris and 
 
 These are the settings that worked for me on my ThinkPad T470. My goal was to get a smooth 60 FPS experience on relatively modest hardware.
 
+### Credits and thanks
+
+Special thanks to **bad_nade** from the Project Reality community for sharing the original scripts in *Troubleshooting tips for PR on Linux + Lutris*, particularly `lutris-script.yml` and `lutris-login-handler-repair.yml`.
+
+This project combines and adapts his original work into a single, easier-to-use Lutris installer.
+
+All credit for the original scripts goes to bad_nade. Thank you for making this possible!
+
+[Original Post](https://forum.realitymod.org/viewtopic.php?t=156085)
+
+
+
 ## Requirements
 
 You will need:
